@@ -1,4 +1,8 @@
 import type { NextConfig } from "next";
 
-const config: NextConfig = { devIndicators: false, agentRules: false };
+const config: NextConfig = {
+  devIndicators: false,
+  agentRules: false,
+  output: process.env.CLOUDFLARE_STATIC_EXPORT === "1" ? "export" : undefined,
+};
 export default config;
